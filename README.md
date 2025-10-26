@@ -17,7 +17,12 @@ Fue desarrollado con **Java** aplicando principios de **Programación Orientada 
 
 ## 🏗️ Tecnologías
 
-- Java 17+
+- Java 21
 - Programación Orientada a Objetos
 - Estructuras de datos (`List`, `ArrayList`)
 - Consola interactiva
+
+---
+
+## 📸 Ejemplo en consola
+<img width="618" height="429" alt="image" src="https://github.com/user-attachments/assets/058ba2de-be90-47ea-940d-52a00525cd09" />
